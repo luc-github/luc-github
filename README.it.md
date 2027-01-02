@@ -1,4 +1,4 @@
-[English](https://github.com/luc-github/luc-github/blob/main/README.md) | [Français](https://github.com/luc-github/luc-github/blob/main/README.fr.md) | [Español](https://github.com/luc-github/luc-github/blob/main/README.es.md) | **Italiano** | [简体中文](https://github.com/luc-github/luc-github/blob/main/README.zh-cn.md) | [繁體中文](https://github.com/luc-github/luc-github/blob/main/README.zh-tw.md)
+[English](https://github.com/luc-github/luc-github/blob/main/README.md) | [Français](https://github.com/luc-github/luc-github/blob/main/README.fr.md) | [Español](https://github.com/luc-github/luc-github/blob/main/README.es.md) | **Italiano** | [Deutsch](https://github.com/luc-github/luc-github/blob/main/README.de.md) | [简体中文](https://github.com/luc-github/luc-github/blob/main/README.zh-cn.md) | [繁體中文](https://github.com/luc-github/luc-github/blob/main/README.zh-tw.md)
 
 ### Salve, mi ha trovato 😄
 
